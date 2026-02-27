@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./css/1-timer.css">
 </head>
 <body>
+<div class="container">
 <input type="text" id="datetime-picker" />
-<button type="button" data-start>Start</button>
+<button type="button" data-start disabled>Start</button>
 
 <div class="timer">
   <div class="field">
@@ -26,6 +27,7 @@
     <span class="value" data-seconds>00</span>
     <span class="label">Seconds</span>
   </div>
+</div>
 </div>
     <script type="module" src="./js/1-timer.js"></script>
 </body>
